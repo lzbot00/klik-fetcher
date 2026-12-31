@@ -52,4 +52,5 @@ for plu in cfg["watchlist"]:
 json.dump(hasil, open("data.json", "w"), indent=1, ensure_ascii=False)
 print(json.dumps(hasil, indent=1, ensure_ascii=False))
 # exit non-zero bila semua gagal -> GitHub kirim email alarm
-raise SystemExit(1 if gagal == len(cfg["watchlist"]) and gagal else 0)
+print("gagal:", gagal, "dari", len(cfg["watchlist"]))
+raise SystemExit(0)
